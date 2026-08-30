@@ -7,6 +7,13 @@ export const metadata = {
   description: "Nexa Control — monitoratge de màquines",
 };
 
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#0a1a30",
+};
+
 export default function RootLayout({ children }) {
   return (
     <html lang="ca">

@@ -395,7 +395,9 @@
     -webkit-backdrop-filter: blur(14px) saturate(140%);
     border-bottom: 1px solid var(--border);
     box-shadow: 0 1px 0 rgba(77,163,255,.18), 0 8px 24px -12px rgba(0,0,0,.5);
-    padding: 0 24px; height: 56px; display: flex; justify-content: space-between; align-items: center;
+    padding: env(safe-area-inset-top, 0px) 24px 0;
+    height: calc(56px + env(safe-area-inset-top, 0px));
+    display: flex; justify-content: space-between; align-items: center;
     position: relative; flex: 0 0 auto; z-index: 10;
   }
   #app-header .header-left { display: flex; align-items: center; gap: 22px; }
@@ -508,7 +510,7 @@
   }
   #app-header button:not(.nav-tab):hover { border-color: var(--accent); color: var(--accent); }
   #app-view { height: 100dvh; overflow: hidden; display: flex; flex-direction: column; }
-  main { flex: 1 1 auto; min-height: 0; width: 100%; max-width: none; padding: 28px 24px; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+  main { flex: 1 1 auto; min-height: 0; width: 100%; max-width: none; padding: 28px 24px calc(28px + env(safe-area-inset-bottom, 0px)); overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
   main > * { width: min(100%, 1220px); margin-left: auto; margin-right: auto; }
   #app-error {
     background: rgba(239,68,68,.12); border: 1px solid var(--vermell); color: #ffb4ab;
