@@ -1,0 +1,279 @@
+/* ─────────────────────────────────────────────────────────────────────
+   Tema clar estil ERP NEXA (blau negrós #1f2738 / #2f3b52 / #46536b).
+   De moment només a la pàgina principal: el layout posa .tema-erp a
+   #app-view quan la ruta és "/". La resta de pantalles continuen amb el
+   tema fosc d'original.css fins que es portin.
+   Redefinir les variables aquí fa que tot el que ja les feia servir
+   (xips, filtres, esquelets...) passi a clar sense tocar-ne les regles.
+   ───────────────────────────────────────────────────────────────────── */
+.tema-erp {
+  --bg: #f0f2f5;
+  --surface: #ffffff;
+  --surface-2: #f4f6f9;
+  --border: #e4e8ee;
+  --text: #1f2738;
+  --text-muted: #6b7686;
+  --accent: #2f3b52;
+  --accent-dark: #1f2738;
+  --verd: #1f9d55;
+  --vermell: #dc2626;
+  --ambre: #d97706;
+  --navy: #1f2738;
+  --navy-2: #2f3b52;
+  --navy-3: #46536b;
+  --shadow-sm: 0 1px 2px rgba(31,39,56,.04);
+  --shadow-md: 0 8px 24px rgba(31,39,56,.09);
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ── Barra superior: blanca amb línia inferior, com la .topbar de l'ERP ── */
+.tema-erp #app-header {
+  background: #fff;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+  border-bottom: 1px solid var(--border);
+  box-shadow: none;
+}
+.tema-erp #app-header .header-logo { box-shadow: 0 0 0 1px var(--border); }
+.tema-erp #app-header .client-name { color: var(--navy); font-size: 15px; font-weight: 600; }
+.tema-erp #app-header .client-name::before { box-shadow: none; }
+.tema-erp .nav-tab { color: #6b7686; }
+.tema-erp .nav-tab:hover { background: #e4e7ed; color: var(--navy); }
+.tema-erp .nav-tab.actiu { background: var(--navy-2); color: #fff; box-shadow: 0 2px 6px rgba(47,59,82,.22); }
+.tema-erp #app-header button:not(.nav-tab) { border-color: var(--border); color: #6b7686; background: #fff; }
+.tema-erp #app-header button:not(.nav-tab):hover { border-color: var(--navy-2); color: var(--navy); }
+
+.tema-erp #app-error { background: #fdecec; color: #b42318; }
+
+/* ── Xip de consum de xarxa ── */
+.tema-erp #consum-xarxa-chip { background: #fff; color: #6b7686; }
+
+/* ── Filtres (desplegables propis) ── */
+.tema-erp .filtres-historic label { color: #a8afb8; font-weight: 700; letter-spacing: .08em; }
+.tema-erp .filtres-historic input,
+.tema-erp .filtres-historic select { background: #fff; color: var(--text); }
+.tema-erp .filtres-historic input:focus { outline: 0; border-color: var(--navy-3); box-shadow: 0 0 0 3px rgba(47,59,82,.1); }
+.tema-erp .app-select-trigger { background: #fff; border-color: var(--border); color: var(--text); }
+.tema-erp .app-select-trigger:hover,
+.tema-erp .app-select.open .app-select-trigger { background: #fff; border-color: var(--navy-3); }
+.tema-erp .app-select-trigger:focus-visible { border-color: var(--navy-3); box-shadow: 0 0 0 3px rgba(47,59,82,.1); }
+.tema-erp .app-select-trigger svg { stroke: #6b7686; }
+.tema-erp .app-select-menu { background: #fff; border-color: var(--border); box-shadow: 0 12px 32px rgba(31,39,56,.14); }
+.tema-erp .app-select-menu button { color: #46536b; }
+.tema-erp .app-select-menu button:hover,
+.tema-erp .app-select-menu button:focus-visible { background: #f0f2f5; color: var(--navy); }
+.tema-erp .app-select-menu button.selected { background: #e4e7ed; color: var(--navy); }
+
+/* Amples: client ample (porta logo), any estret, cercador ocupa la resta. */
+.tema-erp #admin-filtres { gap: 12px; }
+.tema-erp #admin-filtres .filtre-client { flex: 0 0 320px; min-width: 0; }
+.tema-erp #admin-filtres .filtre-any { flex: 0 0 150px; }
+.tema-erp #admin-filtres .filtre-cerca { flex: 0 1 320px; min-width: 240px; }
+
+/* Icona fixa i logo dins el desplegable */
+/* `.filtres-historic button { width:auto }` (original.css) també toca el botó del desplegable. */
+/* Mides i colors dels desplegables de l'ERP (.project-select + .nexa-tf-panel). */
+.tema-erp .filtres-historic .app-select-trigger {
+  width: 100%; min-height: 36px; padding: 0 12px; gap: 9px; justify-content: flex-start;
+  border: 1px solid #e4e8ee; border-radius: 8px; background: #fff; color: #1f2738;
+  font: 400 13px var(--font-body);
+}
+.tema-erp .app-select-trigger > .app-select-text { flex: 1; }
+.tema-erp .app-select-trigger > svg:last-child { margin-left: auto; width: 14px; height: 14px; }
+.tema-erp .app-select-icona { flex: none; display: inline-flex; color: #8a94a3; }
+.tema-erp .app-select-icona svg { width: 19px; height: 19px; flex: none; stroke: currentColor; fill: none; transform: none !important; }
+.tema-erp .app-select-trigger .app-select-logo { flex: none; width: 3.5rem; height: 1.25rem; object-fit: contain; }
+
+.tema-erp .app-select-menu {
+  padding: 0.25rem 0 !important; border: 1px solid #d4d9e2; border-radius: 0.625rem;
+  background: #fff; box-shadow: 0 8px 28px rgba(47,59,82,.18);
+}
+.tema-erp .app-select-menu button {
+  width: 100%; min-height: 0; margin: 0; padding: 0.4375rem 0.75rem; border-radius: 0;
+  font: 400 0.8125rem var(--font-body); color: #2f3b52;
+}
+.tema-erp .app-select-menu button:hover,
+.tema-erp .app-select-menu button:focus-visible { background: #f5f6f8; color: #2f3b52; }
+.tema-erp .app-select-menu button.selected { background: #e9ecf1; color: #2f3b52; font-weight: 700; }
+.tema-erp .app-select-check { display: none; }
+.tema-erp .app-select-opcio { display: flex; align-items: center; gap: 0.75rem; min-width: 0; align-self: stretch; }
+.tema-erp .app-select-opcio-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; align-self: center; }
+.tema-erp .app-select-cli {
+  flex: 0 0 3.75rem; align-self: stretch; min-height: 1rem;
+  display: flex; align-items: center; justify-content: center;
+  padding-right: 0.75rem; border-right: 1px solid #e4e8ee; box-sizing: content-box;
+}
+.tema-erp .app-select-cli .app-select-logo { width: 2.75rem; height: 0.875rem; object-fit: contain; }
+
+/* Cercador amb lupa i creu per esborrar */
+.tema-erp .camp-cerca { position: relative; display: flex; align-items: center; }
+.tema-erp .camp-cerca-icona {
+  position: absolute; left: 11px; width: 19px; height: 19px; color: #8a93a1; pointer-events: none;
+}
+.tema-erp .filtres-historic .camp-cerca input {
+  width: 100%; min-height: 36px; padding: 0 34px 0 38px; font-size: 13px; border-color: #e4e8ee; border-radius: 8px;
+}
+.tema-erp .filtres-historic .camp-cerca-netejar {
+  position: absolute; right: 7px; width: 26px; height: 26px; padding: 0;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: 0; border-radius: 50%; background: transparent; color: #8a93a1; cursor: pointer;
+}
+.tema-erp .filtres-historic .camp-cerca-netejar:hover { background: #e4e7ed; color: var(--navy); }
+.tema-erp .camp-cerca-netejar svg { width: 14px; height: 14px; }
+
+/* ── Xips d'estat (filtre) ── */
+.tema-erp .chips-estat-maquines .estat-badge { background: #fff !important; border-color: var(--border); }
+.tema-erp .chips-estat-maquines .estat-badge:hover { border-color: #c9d0da; filter: none; }
+.tema-erp .estat-comptador { background: #eef1f5; }
+.tema-erp .chips-estat-maquines .estat-badge.actiu .estat-comptador { background: rgba(255,255,255,.7); }
+
+/* ── Insígnies d'estat amb contrast per a fons clar ── */
+.tema-erp .estat-marxa  { background: #e6f6ed; color: #1a7f46; }
+.tema-erp .estat-alarma { background: #fdecec; color: #c0262d; }
+.tema-erp .estat-parada { background: #fdf1e1; color: #b45f06; }
+.tema-erp .estat-incomunicada,
+.tema-erp .estat-desactivada { background: #eef1f5; color: #6b7686; }
+
+/* ── Esquelets de càrrega ── */
+.tema-erp .skeleton-card {
+  background-color: #fff;
+  background-image: linear-gradient(100deg, transparent 30%, rgba(31,39,56,.05) 50%, transparent 70%);
+  border-radius: 0.875rem;
+}
+
+/* ── Targeta de màquina: mateix patró que .proj-c de l'ERP ── */
+.tema-erp #maquines-grid { grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 16px; }
+
+.tema-erp .maquina-card.mc-erp {
+  padding: 0; gap: 0;
+  border-radius: 0.875rem;
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--navy-2);
+  background: #fff;
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+  box-shadow: 0 1px 2px rgba(31,39,56,.04);
+  transition: box-shadow .18s, transform .18s;
+}
+.tema-erp .maquina-card.mc-erp::after { display: none; }
+.tema-erp .maquina-card.mc-erp:hover {
+  border-color: var(--border);
+  box-shadow: 0 8px 24px rgba(31,39,56,.09);
+  transform: translateY(-1px);
+}
+.tema-erp .maquina-card.mc-erp:focus-visible { outline: 2px solid var(--navy-3); outline-offset: 2px; }
+/* La vora esquerra diu l'estat d'un cop d'ull (a l'ERP diu el tipus de projecte). */
+.tema-erp .maquina-card.mc-erp.vora-marxa  { border-left-color: var(--verd); }
+.tema-erp .maquina-card.mc-erp.vora-alarma { border-left-color: var(--vermell); }
+.tema-erp .maquina-card.mc-erp.vora-parada { border-left-color: var(--ambre); }
+.tema-erp .maquina-card.mc-erp.incomunicada,
+.tema-erp .maquina-card.mc-erp.desactivada {
+  border-style: dashed; border-left-style: solid; border-left-color: #c3c9d2;
+  background: #fbfbfc;
+}
+.tema-erp .maquina-card.mc-erp.incomunicada:hover,
+.tema-erp .maquina-card.mc-erp.desactivada:hover { transform: none; box-shadow: 0 1px 2px rgba(31,39,56,.04); }
+
+.mc-erp .mc-cap {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 1.25rem 0.875rem;
+  background: linear-gradient(180deg, #f9fafb 0%, #fff 100%);
+}
+.mc-erp .mc-id {
+  display: flex; flex-direction: column; align-items: center; gap: 0.3125rem;
+  min-width: 4.25rem; max-width: 7.5rem; flex: none;
+}
+.mc-erp .mc-badge {
+  max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  font-family: var(--font-mono); font-weight: 700; color: #fff; font-size: 0.9375rem;
+  padding: 0.4375rem 0.75rem; border-radius: 0.625rem;
+  background: linear-gradient(135deg, #2f3b52, #46536b);
+  box-shadow: 0 2px 6px rgba(47,59,82,.22);
+}
+.mc-erp .mc-tipus {
+  font-size: 0.5625rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: #9aa4b2;
+}
+.mc-erp .mc-titol { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.375rem; }
+.mc-erp .mc-nom {
+  font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: .01em;
+  color: #1f2738; line-height: 1.25;
+  overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+}
+.mc-erp .mc-etiquetes { display: flex; flex-wrap: wrap; gap: 0.375rem; }
+.mc-erp .mc-tag {
+  font-size: 0.6875rem; font-weight: 600; color: #46536b;
+  background: #e4e7ed; border-radius: 999px; padding: 0.1875rem 0.625rem;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;
+}
+.mc-erp .mc-tag-avis { background: #fdf1e1; color: #b45f06; }
+.mc-erp .mc-img {
+  flex: none; width: 6.5rem; height: 4rem;
+  display: flex; align-items: center; justify-content: center;
+}
+.mc-erp .mc-img img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.mc-erp .mc-img-buida {
+  width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+  border: 1px dashed #d5dae2; border-radius: 0.5rem;
+  font-size: 0.625rem; color: #a8afb8; text-align: center;
+}
+
+.mc-erp .mc-meta {
+  display: flex; flex-wrap: wrap; gap: 0.875rem 1.75rem;
+  padding: 0.25rem 1.25rem 1rem;
+}
+.mc-erp .mc-camp { display: flex; flex-direction: column; gap: 0.3125rem; min-width: 0; }
+.mc-erp .mc-lbl {
+  font-size: 0.5938rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: #a8afb8;
+}
+.mc-erp .mc-valor {
+  display: inline-flex; align-items: center; gap: 0.375rem; min-height: 1.5rem;
+  font-size: 0.875rem; font-weight: 700; color: #1f2738;
+}
+.mc-erp .mc-valor svg { width: 14px; height: 14px; color: #9aa4b2; flex: none; }
+.mc-erp .mc-valor .peces-avui-valor { font-variant-numeric: tabular-nums; font-size: 1rem; }
+.mc-erp .torn-punt { width: 7px; height: 7px; border-radius: 50%; flex: none; }
+.mc-erp .estat-badge { align-self: flex-start; }
+
+.mc-erp .mc-peu {
+  border-top: 1px solid #eff1f5; background: #fcfcfd;
+  padding: 0.75rem 1.25rem 0.875rem;
+}
+.tema-erp .mc-erp .barra-row { margin-bottom: 8px; font-size: 11px; }
+.tema-erp .mc-erp .barra-row:last-child { margin-bottom: 0; }
+.tema-erp .mc-erp .barra-label { flex-basis: 84px; color: #8a93a1; font-weight: 600; font-size: 10px; letter-spacing: .06em; }
+.tema-erp .mc-erp .barra-track { height: 6px; background: #e9edf2; }
+.tema-erp .mc-erp .barra-valor { color: #46536b; font-size: 11px; }
+
+@media (max-width: 520px) {
+  .tema-erp #admin-filtres .filtre-client,
+  .tema-erp #admin-filtres .filtre-any,
+  .tema-erp #admin-filtres .filtre-cerca { flex: 1 1 100%; }
+  .tema-erp #maquines-grid { grid-template-columns: 1fr; }
+  .mc-erp .mc-img { width: 4.5rem; height: 3rem; }
+}
+
+/* ── Projectes: botons actius com els de l'ERP (blau negrós ple, text blanc) ── */
+.tema-erp .control-pill { background: #fff; border-color: #e4e8ee; color: #6b7686; }
+.tema-erp .control-pill:hover { border-color: #46536b; color: #46536b; background: #f6f7f9; }
+.tema-erp .control-pill.actiu,
+.tema-erp .torn-chip.actiu {
+  background: linear-gradient(135deg, #2f3b52, #46536b); border-color: transparent; color: #fff;
+}
+.tema-erp .torn-chip { background: #fff; border-color: #e4e8ee; color: #6b7686; }
+.tema-erp .torn-chip:hover { border-color: #46536b; color: #46536b; }
+
+/* ── Plans: colors més foscos per llegir-se sobre blanc (mateixos que PLAN_COLORS) ──
+   El selector porta .client-config-view perquè la regla base d'aquella vista
+   (.client-config-view .plan-card { --plan: silver }) tapava el color de cada pla. */
+.tema-erp .plan-card-silver,
+.tema-erp .client-config-view .plan-card-silver,
+.tema-erp .client-plan-silver { --plan: #7b8696; --client-plan: #7b8696; }
+.tema-erp .plan-card-gold,
+.tema-erp .client-config-view .plan-card-gold,
+.tema-erp .client-plan-gold { --plan: #c08a1e; --client-plan: #c08a1e; }
+.tema-erp .plan-card-diamond,
+.tema-erp .client-config-view .plan-card-diamond,
+.tema-erp .client-plan-diamond { --plan: #2b8fc7; --client-plan: #2b8fc7; }
+.tema-erp .client-card:not(.client-plan-gold):not(.client-plan-diamond) { --client-plan: #7b8696; }
+.tema-erp .plan-card.selected .plan-select-cta { color: #fff; }

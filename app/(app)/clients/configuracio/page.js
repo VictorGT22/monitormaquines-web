@@ -9,7 +9,7 @@ import { useClientsFacturacio } from '../../../lib/useClientsFacturacio';
 // Mateixos colors que --plan a .plan-card-{silver,gold,diamond} — es
 // reutilitzen a la capçalera perquè la insígnia "Pla contractat" es llegeixi
 // com el mateix llenguatge visual, no com una etiqueta de text solta.
-const PLAN_COLORS = { silver: '#aeb8c5', gold: '#e5b94f', diamond: '#6bc7f5' };
+const PLAN_COLORS = { silver: '#7b8696', gold: '#c08a1e', diamond: '#2b8fc7' };
 
 const PLANS = [
   { id: 'silver', nom: 'Silver', subtitol: 'Nivell bàsic', descripcio: 'Per a equips petits', dispositius: 2, usuaris: 1, admins: 1 },

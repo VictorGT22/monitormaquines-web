@@ -2,7 +2,18 @@
 
 import { useEffect, useId, useRef, useState } from 'react';
 
-export default function AppSelect({ value = '', onChange, options = [], ariaLabel, className = '' }) {
+// Logo d'una opció de client (estil desplegable de l'ERP). Al botó només surt si n'hi ha;
+// a la llista ocupa una columna fixa separada amb una línia, buida si el client no en té.
+function LogoOpcio({ option, enLlista = false }) {
+  if (!('logo' in option)) return null;
+  const img = option.logo ? <img className="app-select-logo" src={option.logo} alt="" draggable={false} /> : null;
+  if (!enLlista) return img;
+  return <span className="app-select-cli">{img}</span>;
+}
+
+// `icon`: icona fixa a l'esquerra del botó. Una opció amb la clau `logo` (data URL o null)
+// mostra el logo (o les inicials) al botó i a la llista.
+export default function AppSelect({ value = '', onChange, options = [], ariaLabel, className = '', icon = null }) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef(null);
   const listId = useId();
@@ -49,7 +60,9 @@ export default function AppSelect({ value = '', onChange, options = [], ariaLabe
         onClick={() => setOpen((current) => !current)}
         onKeyDown={onKeyDown}
       >
-        <span>{selected?.label ?? ''}</span>
+        {icon ? <span className="app-select-icona" aria-hidden="true">{icon}</span> : null}
+        {selected ? <LogoOpcio option={selected} /> : null}
+        <span className="app-select-text">{selected?.label ?? ''}</span>
         <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" /></svg>
       </button>
       {open && (
@@ -65,7 +78,7 @@ export default function AppSelect({ value = '', onChange, options = [], ariaLabe
                 key={String(option.value)}
                 onClick={() => select(option.value)}
               >
-                <span>{option.label}</span>{active && <span className="app-select-check">✓</span>}
+                <span className="app-select-opcio"><LogoOpcio option={option} enLlista /><span className="app-select-opcio-text">{option.label}</span></span>{active && <span className="app-select-check">✓</span>}
               </button>
             );
           })}

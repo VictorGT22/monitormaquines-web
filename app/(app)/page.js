@@ -1,18 +1,33 @@
 'use client';
 
+import { useEffect, useState } from 'react';
 import { useAuth } from '../lib/auth-context';
 import { useMaquines } from '../lib/useMaquines';
 import { useConsumXarxa } from '../lib/useConsumXarxa';
 import { t } from '../lib/i18n';
-import { IconaWifiOff } from '../lib/icons';
+import { IconaWifiOff, IconaEmpresa, IconaCalendari, IconaCerca, IconaCreu } from '../lib/icons';
 import MaquinaCard from '../components/MaquinaCard';
 import AppSelect from '../components/AppSelect';
+import { getLogosClients } from '../lib/api';
+import { retallaLogo } from '../lib/logoRetall';
 
 const ESTATS_CHIP = ['marxa', 'parada', 'alarma', 'incomunicada', 'desactivada'];
 
 export default function HomePage() {
-  const { sessio } = useAuth();
+  const { sessio, token } = useAuth();
   const esAdmin = sessio?.rol === 'admin';
+  // Logos dels clients (els de l'ERP), un sol cop. Si falla, el desplegable mostra les inicials.
+  const [logosClients, setLogosClients] = useState({});
+  useEffect(() => {
+    if (!esAdmin || !token) return;
+    let viu = true;
+    // Sense marges (mateix retall que l'ERP): així tots els logos es veuen de la mateixa mida.
+    getLogosClients(token)
+      .then((r) => Promise.all(Object.entries(r || {}).map(async ([clau, dades]) => [clau, await retallaLogo(dades)])))
+      .then((files) => { if (viu) setLogosClients(Object.fromEntries(files)); })
+      .catch((err) => console.warn('Logos de clients no disponibles:', err?.message || err));
+    return () => { viu = false; };
+  }, [esAdmin, token]);
   const idioma = sessio?.idioma || 'ca';
   const {
     maquines, carregant, comptesEstat, filtresAdmin,
@@ -41,28 +56,37 @@ export default function HomePage() {
 
       {esAdmin && (
         <div id="admin-filtres" className="filtres-historic">
-          <div>
+          <div className="filtre-client">
             <label>{t(idioma, 'admin_client')}</label>
-            <AppSelect ariaLabel={t(idioma, 'admin_client')} value={filtreClient} onChange={setFiltreClient} options={[
-              { value: '', label: t(idioma, 'admin_totsClients') },
-              ...(filtresAdmin?.clients || []).map((c) => ({ value: c.tenantId, label: c.nom })),
+            <AppSelect ariaLabel={t(idioma, 'admin_client')} value={filtreClient} onChange={setFiltreClient} icon={filtreClient ? null : <IconaEmpresa />} options={[
+              { value: '', label: '— ' + t(idioma, 'admin_totsClients') + ' —' },
+              ...(filtresAdmin?.clients || []).map((c) => ({ value: c.tenantId, label: c.nom, logo: logosClients[String(c.nom || '').trim().toUpperCase()] || null })),
             ]} />
           </div>
-          <div>
+          <div className="filtre-any">
             <label>{t(idioma, 'f_any')}</label>
-            <AppSelect ariaLabel={t(idioma, 'f_any')} value={filtreAny} onChange={setFiltreAny} options={[
+            <AppSelect ariaLabel={t(idioma, 'f_any')} value={filtreAny} onChange={setFiltreAny} icon={filtreAny ? null : <IconaCalendari />} options={[
               { value: '', label: t(idioma, 'f_tots') },
               ...(filtresAdmin?.anys || []).map((a) => ({ value: a, label: a })),
             ]} />
           </div>
-          <div style={{ flex: 1, minWidth: 160 }}>
+          <div className="filtre-cerca">
             <label>{t(idioma, 'admin_cercarLbl')}</label>
-            <input
-              type="text"
-              placeholder={t(idioma, 'admin_cercar')}
-              value={filtreText}
-              onChange={(e) => setFiltreText(e.target.value)}
-            />
+            <div className="camp-cerca">
+              <IconaCerca className="camp-cerca-icona" />
+              <input
+                type="text"
+                placeholder={t(idioma, 'admin_cercar')}
+                value={filtreText}
+                onChange={(e) => setFiltreText(e.target.value)}
+                onKeyDown={(e) => { if (e.key === 'Escape') setFiltreText(''); }}
+              />
+              {filtreText ? (
+                <button type="button" className="camp-cerca-netejar" aria-label={t(idioma, 'netejar_cerca')} onClick={() => setFiltreText('')}>
+                  <IconaCreu />
+                </button>
+              ) : null}
+            </div>
           </div>
         </div>
       )}

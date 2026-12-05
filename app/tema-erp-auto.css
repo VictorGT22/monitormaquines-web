@@ -1,0 +1,390 @@
+/* GENERAT per scripts/genera-tema-erp.py a partir d'original.css: colors foscos fixos traduïts a la
+   paleta clara de l'ERP. No editar a mà; els retocs van a tema-erp.css. */
+.tema-erp #dispositius-view .dispositius-dies-badge { border: 1px solid #c9d0da; color: #46536b; background: #ffffff; }
+.tema-erp #dispositius-view .device-kpi { border-color: #e4e8ee; background: #ffffff; }
+.tema-erp #dispositius-view .device-kpi:hover { border-color: #c9d0da; background: #ffffff; }
+.tema-erp #dispositius-view .device-kpi-icon { background: color-mix(in srgb,var(--metric) 9%,#ffffff); }
+.tema-erp #dispositius-view .device-kpi > span:not(.device-kpi-icon) { color: #6b7686; }
+.tema-erp #dispositius-view .dispositius-section-label { color: #6b7686; }
+.tema-erp #dispositius-view .dispositius-llegenda { color: #46536b; }
+.tema-erp #dispositius-view .grafic-connectivitat-wrap { border: 1px solid #e4e8ee; background: #ffffff; }
+.tema-erp #dispositius-view .taula-scroll { border: 1px solid #e4e8ee; background: #ffffff; }
+.tema-erp #dispositius-view .connection-table-wrap { border: 1px solid #e4e8ee; }
+.tema-erp #dispositius-view .taula-dispositius { color: #1f2738; }
+.tema-erp #dispositius-view .taula-dispositius th { border-bottom: 1px solid #c9d0da; background: #ffffff; color: #6b7686; }
+.tema-erp #dispositius-view .taula-dispositius td { border-bottom: 1px solid #e4e8ee; background: #ffffff; }
+.tema-erp #dispositius-view .taula-dispositius tbody tr:hover td { background: #ffffff; }
+.tema-erp #dispositius-view .dispositiu-nom { color: #1f2738; }
+.tema-erp #dispositius-view .dispositiu-id { color: #6b7686; }
+.tema-erp #dispositius-view .chip-rol { border: 1px solid #c9d0da; color: #46536b; background: #ffffff; }
+.tema-erp #dispositius-view .device-count { color: #1f2738; }
+.tema-erp #dispositius-view .empty-state,
+.tema-erp #dispositius-view .skeleton-card { border: 1px solid #e4e8ee; background: #ffffff; }
+.tema-erp .pla-badge { color: #46536b; background: #ffffff; border: 1px solid #c9d0da; }
+.tema-erp .plan-card { background: var(--surface-2,#f4f6f9); }
+.tema-erp .plan-card.selected { box-shadow: 0 0 0 2px rgba(47,59,82,0.13); background: rgba(47,59,82,0.07); }
+.tema-erp .quota-row span { background: var(--surface-2,#f4f6f9); }
+.tema-erp .btn-primary { color: #ffffff; }
+.tema-erp .modal-backdrop { background: rgba(255,255,255,0.92); }
+.tema-erp .user-modal { box-shadow: 0 24px 70px rgba(31,39,56,0.158); }
+.tema-erp .user-form input,
+.tema-erp .user-form select { background: var(--surface-2,#f4f6f9); }
+.tema-erp .password-field button { background: #ffffff; }
+.tema-erp .client-config-header::after { background: linear-gradient(90deg,var(--accent),rgba(47,59,82,0)); }
+.tema-erp .config-panel::before { background: linear-gradient(90deg,transparent 0%,rgba(47,59,82,0.08) 7%,rgba(138,149,165,.42) 22%,rgba(138,149,165,.42) 78%,rgba(47,59,82,0.08) 93%,transparent 100%); }
+.tema-erp .user-modal { background: linear-gradient(155deg,#ffffff,#ffffff); }
+.tema-erp .config-apartat-icona { background: rgba(47,59,82,0.09); border: 1px solid rgba(47,59,82,0.18); }
+.tema-erp .config-apartat:not(.desactivat):hover .config-apartat-icona { background: rgba(47,59,82,0.15); }
+.tema-erp .config-projecte-header::after { background: linear-gradient(90deg,var(--accent),rgba(47,59,82,0)); }
+.tema-erp .config-identificacio input { box-shadow: inset 0 1px 0 rgba(31,39,56,0.0225); }
+.tema-erp .device-kpi { background: linear-gradient(145deg,var(--surface),rgba(255,255,255,0.92)); }
+.tema-erp .device-kpi:hover { border-color: rgba(47,59,82,0.3); }
+.tema-erp .grafic-connectivitat-wrap { background: linear-gradient(180deg,rgba(255,255,255,0.92),rgba(255,255,255,0.92)); box-shadow: 0 14px 38px -32px #f4f6f9; }
+.tema-erp .connection-table-wrap,
+.tema-erp .taula-scroll { box-shadow: 0 12px 34px -30px #f4f6f9; }
+.tema-erp .taula-dispositius tbody tr:hover { background: rgba(47,59,82,0.045); }
+.tema-erp .app-select-trigger { border: 1px solid rgba(31,39,56,0.099); background: #ffffff; color: #1f2738; }
+.tema-erp .app-select-trigger:hover,
+.tema-erp .app-select.open .app-select-trigger { border-color: rgba(31,39,56,0.405); background: #ffffff; }
+.tema-erp .app-select-trigger:focus-visible { border-color: rgba(31,39,56,0.495); box-shadow: 0 0 0 3px rgba(31,39,56,0.0495); }
+.tema-erp .app-select-trigger svg { stroke: #46536b; }
+.tema-erp .app-select-menu { border: 1px solid rgba(31,39,56,0.117); background: #ffffff; box-shadow: 0 18px 45px rgba(31,39,56,0.147); }
+.tema-erp .app-select-menu button { color: #46536b; }
+.tema-erp .app-select-menu button:hover,
+.tema-erp .app-select-menu button:focus-visible { background: rgba(31,39,56,0.0585); color: #1f2738; }
+.tema-erp .app-select-menu button.selected { background: rgba(31,39,56,0.0765); color: #1f2738; }
+.tema-erp #loading-view { background: radial-gradient(60% 50% at 15% 20%, rgba(47,59,82,0.28) 0%, transparent 60%),
+      radial-gradient(55% 45% at 85% 15%, rgba(80,140,255,.22) 0%, transparent 65%),
+      radial-gradient(70% 60% at 50% 100%, rgba(255,255,255,0.92) 0%, transparent 70%),
+      linear-gradient(165deg, #ffffff 0%, #ffffff 55%, #1c3f6e 100%); }
+.tema-erp .loading-logo-circle { border: 3px solid rgba(31,39,56,0.81); box-shadow: 0 14px 40px rgba(31,39,56,0.147), 0 0 0 8px rgba(47,59,82,0.12); }
+.tema-erp #app-header { background: rgba(255,255,255,0.92); box-shadow: 0 1px 0 rgba(47,59,82,0.18), 0 8px 24px -12px rgba(31,39,56,0.175); }
+.tema-erp #app-header .header-logo { box-shadow: 0 0 0 4px rgba(47,59,82,0.2), 0 4px 14px rgba(31,39,56,0.122); }
+.tema-erp .nav-tab.actiu { box-shadow: 0 2px 12px -2px rgba(47,59,82,0.6); }
+.tema-erp .chip-nexacontrol { box-shadow: 0 3px 8px rgba(31,39,56,0.122), inset 0 1px 0 rgba(31,39,56,0.225); border-top: 1px solid rgba(31,39,56,0.18); border-bottom: 1px solid rgba(31,39,56,0.18); }
+.tema-erp .chip-suspes { background: linear-gradient(135deg, #4b5563, #ffffff); box-shadow: 0 3px 8px rgba(31,39,56,0.122), inset 0 1px 0 rgba(31,39,56,0.135); border-top: 1px solid rgba(31,39,56,0.108); border-bottom: 1px solid rgba(31,39,56,0.108); }
+.tema-erp .btn-neutral:hover { border-color: rgba(31,39,56,0.225); }
+.tema-erp .btn-activar.loading::after,
+.tema-erp .btn-toggle-actiu.loading::after { border: 2px solid rgba(31,39,56,0.315); }
+.tema-erp #consum-xarxa-chip { background: var(--surface-2, #f4f6f9); }
+.tema-erp .maquina-card { background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.92)); box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(31,39,56,0.045); }
+.tema-erp .maquina-card::after { background: linear-gradient(115deg, transparent, rgba(31,39,56,0.144), transparent); }
+.tema-erp .maquina-card:hover { border-color: rgba(47,59,82,0.4); box-shadow: var(--shadow-accent), inset 0 1px 0 rgba(31,39,56,0.045); }
+.tema-erp .maquina-card.incomunicada:hover,
+.tema-erp .maquina-card.desactivada:hover { box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(31,39,56,0.027); }
+.tema-erp .estat-comptador { background: rgba(31,39,56,0.084); }
+.tema-erp .taula-vores-columnes th:not(:last-child),
+.tema-erp .taula-vores-columnes td:not(:last-child) { border-right: 1px solid rgba(31,39,56,0.045); }
+.tema-erp .fitxa-subnav a:hover { color: #1f2738; }
+.tema-erp .fitxa-subnav a.actiu { color: #1f2738; }
+.tema-erp .fitxa-vistes .nav-tab:hover { color: #1f2738; }
+.tema-erp .fitxa-vistes .nav-tab.actiu { color: #1f2738; background: rgba(31,39,56,0.072); }
+.tema-erp .panell { background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.92)); }
+.tema-erp .oee-popover { box-shadow: var(--shadow-lg, 0 20px 50px rgba(31,39,56,0.175)); }
+.tema-erp .secondary-btn { border: 1px solid rgba(47,59,82,0.35); background: rgba(47,59,82,0.12); color: #2f3b52; }
+.tema-erp .secondary-btn:hover { background: rgba(47,59,82,0.18); border-color: rgba(47,59,82,0.55); }
+.tema-erp .cronologia-lupa-trams span.cronologia-lupa-cursor { box-shadow: 0 0 0 1px rgba(31,39,56,0.158); }
+.tema-erp tr.fila-realçada { background: rgba(47,59,82,0.22) !important; }
+.tema-erp #panell-cronologia.cronologia-carregant .cronologia-grafic-wrap::after { background: rgba(255,255,255,0.92); border: 1px solid rgba(47,59,82,0.35); color: #2f3b52; }
+.tema-erp .filtres-historic .filtre-torn-btn.actiu { background: rgba(47,59,82,0.18); }
+.tema-erp .filtres-historic .filtre-torn-btn.actiu[data-torn="Tarda"] { color: #2f3b52; }
+.tema-erp .resum-torn[data-torn="Tarda"] { border-left-color: #2f3b52; }
+.tema-erp .resum-capcalera { background: linear-gradient(110deg, rgba(62,220,142,.09), rgba(255,255,255,0.92) 48%, rgba(255,255,255,0.92)); }
+.tema-erp .resum-estat-linia { color: #1f2738; }
+.tema-erp .resum-kpi { background: linear-gradient(150deg, rgba(255,255,255,0.92), rgba(255,255,255,0.94)); }
+.tema-erp .resum-kpi > strong { color: #1f2738; }
+.tema-erp .resum-progress { background: rgba(31,39,56,0.063); }
+.tema-erp .resum-bloc { background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.92)); }
+.tema-erp .resum-bloc-head h4 { color: #1f2738; }
+.tema-erp .resum-llegenda i:nth-child(2) { border-top: 1px dashed rgba(31,39,56,0.405); }
+.tema-erp .resum-chart-lines i { border-top: 1px solid rgba(31,39,56,0.045); }
+.tema-erp .resum-chart-objectiu { stroke: rgba(31,39,56,0.342); }
+.tema-erp .resum-alerta { border-top: 1px solid rgba(31,39,56,0.0495); }
+.tema-erp .resum-alerta-blava > i { background: rgba(47,59,82,0.12); }
+.tema-erp .resum-context dl div { border-top: 1px solid rgba(31,39,56,0.0405); }
+.tema-erp .resum-previsio-xifra strong { color: #1f2738; }
+.tema-erp .resum-previsio-bar { background: rgba(31,39,56,0.063); }
+.tema-erp .resum-comparativa-grid > div { border-top: 1px solid rgba(31,39,56,0.045); }
+.tema-erp .resum-comparativa-grid > div:nth-child(odd) { border-right: 1px solid rgba(31,39,56,0.045); }
+.tema-erp .resum-indicadors-extra { background: rgba(255,255,255,0.92); }
+.tema-erp .resum-indicadors-extra article { border-right: 1px solid rgba(31,39,56,0.0495); }
+.tema-erp .resum-indicadors-extra strong { color: #1f2738; }
+.tema-erp .resum-extra-aire { background: rgba(47,59,82,0.11); }
+@media (max-width:900px) {
+  .tema-erp .resum-indicadors-extra article:nth-child(-n+2) { border-bottom: 1px solid rgba(31,39,56,0.0495); }
+}
+@media (max-width:560px) {
+  .tema-erp .resum-indicadors-extra article { border-bottom: 1px solid rgba(31,39,56,0.0495); }
+}
+.tema-erp .cronologia-any-head h4 { color: #1f2738; }
+.tema-erp .cronologia-any-bloc { border-top: 1px solid rgba(31,39,56,0.054); }
+.tema-erp .cronologia-any-bloc h5 { color: #1f2738; }
+.tema-erp .skeleton-card { background-image: linear-gradient(100deg, transparent 30%, rgba(31,39,56,0.045) 50%, transparent 70%); }
+.tema-erp .cronologia-skeleton-head,
+.tema-erp .cronologia-skeleton-bars,
+.tema-erp .cronologia-skeleton-kpis { background: rgba(31,39,56,0.045); }
+.tema-erp .date-popup { background: linear-gradient(180deg, rgba(255,255,255,0.97), rgba(255,255,255,0.97)); box-shadow: 0 20px 50px rgba(31,39,56,0.175); }
+.tema-erp .projecte-card-configurable:hover { border-color: rgba(31,39,56,0.495); }
+.tema-erp .projecte-card-configurable:focus-visible { outline: 2px solid rgba(31,39,56,0.72); }
+.tema-erp .config-identificacio input:focus,
+.tema-erp .config-apartat input:focus { box-shadow: 0 0 0 3px rgba(47,59,82,0.12); }
+.tema-erp .config-apartat::before { background: linear-gradient(90deg, transparent 0%, rgba(47,59,82,0.08) 7%, rgba(138,149,165,.42) 22%, rgba(138,149,165,.42) 78%, rgba(47,59,82,0.08) 93%, transparent 100%); }
+.tema-erp .config-toggle span { box-shadow: 0 1px 4px rgba(31,39,56,0.0875); }
+.tema-erp .config-data .date-input:hover { border-color: rgba(47,59,82,0.55); }
+.tema-erp .config-data .date-input:focus-visible { box-shadow: 0 0 0 3px rgba(47,59,82,0.12); }
+.tema-erp .config-mode-selector button.actiu { background: rgba(47,59,82,0.18); }
+.tema-erp .time-input:focus-visible { box-shadow: 0 0 0 3px rgba(47,59,82,0.12); }
+.tema-erp .config-dia.actiu { background: rgba(47,59,82,0.18); }
+.tema-erp .manteniment-material-llista li { background: var(--surface-2, #f4f6f9); }
+.tema-erp .manteniment-card { background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.92)); }
+.tema-erp .projecte-card { background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.92)); box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(31,39,56,0.045); }
+.tema-erp .projecte-card::after { background: linear-gradient(115deg, transparent, rgba(31,39,56,0.126), transparent); }
+.tema-erp .projecte-card:hover { border-color: rgba(31,39,56,0.495); box-shadow: var(--shadow-md), inset 0 1px 0 rgba(31,39,56,0.072); }
+.tema-erp .projecte-card.suspes:hover { box-shadow: var(--shadow-sm), inset 0 1px 0 rgba(31,39,56,0.045); }
+.tema-erp .control-pill:hover { border-color: rgba(47,59,82,0.35); }
+.tema-erp .control-pill.actiu { background: rgba(47,59,82,0.16); }
+.tema-erp .idioma-popup { box-shadow: 0 10px 30px rgba(31,39,56,0.14); }
+.tema-erp .client-card { background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(255,255,255,0.92)); }
+.tema-erp .client-card::after { background: rgba(31,39,56,0.027); }
+.tema-erp .client-card:hover { border-color: rgba(31,39,56,0.495); }
+.tema-erp .client-card-meta > span:not(.pla-badge) { background: rgba(31,39,56,0.045); border: 1px solid rgba(31,39,56,0.036); }
+.tema-erp .client-card-linia,
+.tema-erp .client-card-total { border-top: 1px solid rgba(31,39,56,0.054); }
+.tema-erp .client-card-action { color: #1f2738; border-top: 1px solid rgba(31,39,56,0.0405); }
+.tema-erp .client-card:hover .client-card-action { color: #1f2738; }
+.tema-erp .projecte-card-action { border-top: 1px solid rgba(31,39,56,0.0495); }
+.tema-erp .projecte-card-configurable:hover .projecte-card-action,
+.tema-erp .projecte-card-configurable:focus-visible .projecte-card-action { color: #1f2738; }
+.tema-erp .torn-chip.actiu { background: rgba(47,59,82,0.18); }
+.tema-erp .torn-chip.actiu[data-torn="Tarda"] { color: #2f3b52; }
+.tema-erp .client-config-header::after { background: linear-gradient(90deg,rgba(31,39,56,0.198),rgba(31,39,56,0.036) 68%,transparent); }
+.tema-erp .client-plans-section::before,
+.tema-erp .client-users-section::before { background: linear-gradient(90deg,transparent,rgba(31,39,56,0.108) 12%,rgba(31,39,56,0.108) 88%,transparent); }
+.tema-erp .config-section-heading h3 { color: #1f2738; }
+.tema-erp .client-config-view .plan-card { background: linear-gradient(180deg,rgba(255,255,255,0.96),rgba(255,255,255,0.96)); }
+.tema-erp .client-config-view .plan-card:hover { border-color: rgba(31,39,56,0.495); }
+.tema-erp .client-config-view .plan-card.selected { background: linear-gradient(180deg,color-mix(in srgb,var(--plan) 9%,#ffffff),#ffffff); }
+.tema-erp .plan-subtitle { color: #46536b; }
+.tema-erp .client-config-view .plan-feature { color: #46536b; }
+.tema-erp .client-config-view .plan-feature b { color: #1f2738; }
+.tema-erp .plan-recommended { border: 1px solid rgba(31,39,56,0.252); }
+.tema-erp .client-usage-strip { background: rgba(255,255,255,0.92); }
+.tema-erp .client-usage-strip > div { border-right: 1px solid rgba(31,39,56,0.0495); }
+.tema-erp .usage-projectes strong { color: #1f2738; }
+.tema-erp .usage-meter b { color: #1f2738; }
+.tema-erp .usage-meter progress::-webkit-progress-bar { background: rgba(31,39,56,0.063); }
+.tema-erp .client-users-table th { background: #ffffff; color: #6b7686; }
+.tema-erp .client-user-avatar { background: #ffffff; color: #46536b; }
+.tema-erp .client-user-cell strong { color: #1f2738; }
+.tema-erp .client-users-table .chip-rol { border: 1px solid rgba(31,39,56,0.09); background: rgba(31,39,56,0.036); color: #46536b; }
+.tema-erp .client-users-table .chip-admin { border-color: rgba(47,59,82,0.32); background: rgba(47,59,82,0.12); }
+.tema-erp .client-user-edit:hover { color: #1f2738; }
+.tema-erp .client-users-table { background: linear-gradient(180deg,rgba(255,255,255,0.92),rgba(255,255,255,0.92)); box-shadow: 0 18px 44px -34px #f4f6f9; }
+@media (max-width:900px) {
+  .tema-erp .client-usage-strip > div { border-bottom: 1px solid rgba(31,39,56,0.0495); }
+}
+.tema-erp .client-config-view .config-back:hover { color: #1f2738; }
+.tema-erp .client-config-view .client-config-header { background: linear-gradient(180deg,rgba(255,255,255,0.96),rgba(255,255,255,0.96)); }
+.tema-erp .client-config-view .client-config-header h2 { color: #1f2738; }
+.tema-erp .client-config-view .config-eyebrow { color: #46536b; }
+.tema-erp .client-config-view .client-config-header p { color: #46536b; }
+.tema-erp .client-config-view .client-config-estat { border: 1px solid rgba(31,39,56,0.072); background: rgba(255,255,255,0.92); }
+.tema-erp .client-config-view .client-config-estat strong { color: #1f2738; }
+.tema-erp .client-config-view .config-section-heading h3 { color: #1f2738; }
+.tema-erp .client-config-view .config-section-heading p { color: #6b7686; }
+.tema-erp .client-config-view .client-users-section { background: linear-gradient(180deg,rgba(255,255,255,0.96),rgba(255,255,255,0.96)); }
+.tema-erp .client-config-view .client-users-section .btn-primary { border-color: rgba(31,39,56,0.18); }
+.tema-erp .client-config-view .client-users-table { border-color: rgba(31,39,56,0.09); background: rgba(255,255,255,0.92); }
+.tema-erp .client-config-view .client-users-table th { background: rgba(255,255,255,0.92); color: #46536b; }
+.tema-erp .client-config-view .client-users-table td { border-color: rgba(31,39,56,0.0585); }
+.tema-erp .client-config-view .client-user-avatar { border: 1px solid rgba(31,39,56,0.063); background: #ffffff; }
+.tema-erp .client-config-view .client-user-edit { color: #46536b; }
+.tema-erp .client-config-view .client-user-edit:hover { color: #1f2738; }
+.tema-erp .client-config-view .client-config-header::before { background: linear-gradient(90deg,transparent,rgba(31,39,56,0.18) 12%,rgba(31,39,56,0.18) 88%,transparent); }
+.tema-erp .client-config-view .client-users-section::after { background: linear-gradient(90deg,transparent,rgba(31,39,56,0.18) 12%,rgba(31,39,56,0.18) 88%,transparent); }
+.tema-erp .client-config-view .client-users-section .config-section-heading h3 { color: #1f2738; }
+.tema-erp .client-config-view .client-users-section .config-section-heading p { color: #46536b; }
+.tema-erp .client-config-view .client-users-table { border-color: rgba(31,39,56,0.144); background: rgba(255,255,255,0.92); }
+.tema-erp .client-config-view .client-users-table th { background: #ffffff; color: #46536b; }
+.tema-erp .client-config-view .client-users-table td { color: #1f2738; }
+.tema-erp .client-config-view .client-user-cell strong { color: #1f2738; }
+.tema-erp .client-config-view .client-user-cell div span { color: #46536b; }
+.tema-erp .client-config-view .client-user-avatar { color: #1f2738; }
+.tema-erp .client-config-view .client-users-table .chip-rol { color: #1f2738; }
+.tema-erp .client-config-view .client-user-edit { color: #1f2738; }
+.tema-erp .client-config-view .modal-backdrop { background: rgba(255,255,255,0.92); }
+.tema-erp .client-config-view .user-modal { border: 1px solid rgba(31,39,56,0.126); background: linear-gradient(180deg,rgba(255,255,255,0.99),rgba(255,255,255,0.99)); box-shadow: 0 24px 70px rgba(31,39,56,0.175); }
+.tema-erp .client-config-view .modal-heading { border-bottom: 1px solid rgba(31,39,56,0.063); }
+.tema-erp .client-config-view .modal-heading h3 { color: #1f2738; }
+.tema-erp .client-config-view .modal-heading p { color: #46536b; }
+.tema-erp .client-config-view .modal-close { color: #46536b; }
+.tema-erp .client-config-view .modal-close:hover { background: rgba(31,39,56,0.054); color: #1f2738; }
+.tema-erp .client-config-view .user-form label { color: #46536b; }
+.tema-erp .client-config-view .user-form input,
+.tema-erp .client-config-view .user-form select { border: 1px solid rgba(31,39,56,0.09); background: #ffffff; color: #1f2738; }
+.tema-erp .client-config-view .user-form input:focus,
+.tema-erp .client-config-view .user-form select:focus { border-color: rgba(31,39,56,0.45); box-shadow: 0 0 0 3px rgba(31,39,56,0.054); background: #ffffff; }
+.tema-erp .client-config-view .user-field { color: #46536b; }
+.tema-erp .client-config-view .role-select-trigger { border: 1px solid rgba(31,39,56,0.09); background: #ffffff; color: #1f2738; }
+.tema-erp .client-config-view .role-select-trigger:hover,
+.tema-erp .client-config-view .role-select-field.open .role-select-trigger { border-color: rgba(31,39,56,0.45); background: #ffffff; }
+.tema-erp .client-config-view .role-select-trigger:focus-visible { border-color: rgba(31,39,56,0.585); box-shadow: 0 0 0 3px rgba(31,39,56,0.054); }
+.tema-erp .client-config-view .role-select-trigger svg { stroke: #46536b; }
+.tema-erp .client-config-view .role-select-menu { border: 1px solid rgba(31,39,56,0.126); background: #ffffff; box-shadow: 0 18px 40px rgba(31,39,56,0.147); }
+.tema-erp .client-config-view .role-select-menu button { color: #46536b; }
+.tema-erp .client-config-view .role-select-menu button:hover { background: rgba(31,39,56,0.063); color: #1f2738; }
+.tema-erp .client-config-view .role-select-menu button.selected { background: rgba(31,39,56,0.081); color: #1f2738; }
+.tema-erp .client-config-view .role-select-menu button b { color: #46536b; }
+.tema-erp #fitxa-view .fitxa-vistes { border: 1px solid rgba(31,39,56,0.072); background: rgba(255,255,255,0.92); }
+.tema-erp #fitxa-view .fitxa-vistes .nav-tab { color: #6b7686; }
+.tema-erp #fitxa-view .fitxa-vistes .nav-tab:hover { background: rgba(31,39,56,0.0405); color: #1f2738; }
+.tema-erp .client-config-view .password-field button { border-color: rgba(31,39,56,0.09); background: #ffffff; color: #1f2738; }
+.tema-erp .client-config-view .password-field button:hover { background: #ffffff; color: #1f2738; }
+.tema-erp .client-config-view .modal-actions { border-top: 1px solid rgba(31,39,56,0.063); }
+.tema-erp .client-config-view .modal-actions .btn-secondary { border-color: rgba(31,39,56,0.144); color: #1f2738; }
+.tema-erp .client-config-view .modal-actions .btn-secondary:hover { border-color: rgba(31,39,56,0.45); color: #1f2738; }
+.tema-erp #fitxa-view #panell-parades { border: 1px solid rgba(31,39,56,0.099); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #panell-parades .parades-panel-head span { color: #46536b; }
+.tema-erp #panell-parades .parades-panel-head h3 { color: #1f2738; }
+.tema-erp #panell-parades .parades-panel-head > strong { border: 1px solid rgba(31,39,56,0.09); background: rgba(31,39,56,0.0405); color: #46536b; }
+.tema-erp #panell-parades .taula-scroll { border: 1px solid rgba(31,39,56,0.108); background: rgba(255,255,255,0.92); }
+.tema-erp #panell-parades #parades-taula th { border-color: rgba(31,39,56,0.063); background: #ffffff; color: #46536b; }
+.tema-erp #panell-parades #parades-taula td { border-color: rgba(31,39,56,0.0585); color: #1f2738; }
+.tema-erp #panell-parades #parades-taula td:first-child { color: #1f2738; }
+.tema-erp #panell-parades #parades-taula tr:hover { background: rgba(31,39,56,0.036); }
+.tema-erp #panell-parades > .secondary-btn { border: 1px solid rgba(31,39,56,0.144); color: #1f2738; }
+.tema-erp #panell-parades > .secondary-btn:hover { border-color: rgba(31,39,56,0.45); background: rgba(31,39,56,0.045); color: #1f2738; }
+.tema-erp #fitxa-view #panell-actives { border-color: rgba(31,39,56,0.099); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #panell-actives .incidencies-panel-head > span { color: #46536b; }
+.tema-erp #fitxa-view .panell .taula-scroll table thead th,
+.tema-erp #fitxa-view #panell-parades #parades-taula thead th { background: #ffffff; color: #46536b; }
+.tema-erp #fitxa-view .panell .taula-scroll table tbody td { background: #ffffff; }
+.tema-erp #fitxa-view .panell .taula-scroll table tbody tr:hover td { background: rgba(255,255,255,0.92); }
+.tema-erp #fitxa-view #panell-historic { border: 1px solid rgba(31,39,56,0.099); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #panell-historic .historic-panel-head > span { color: #46536b; }
+.tema-erp #panell-historic .historic-panel-head > strong { border: 1px solid rgba(31,39,56,0.09); background: rgba(31,39,56,0.0405); color: #46536b; }
+.tema-erp #panell-historic .filtres-historic label { color: #46536b; }
+.tema-erp #panell-historic .filtres-historic input,
+.tema-erp #panell-historic .filtres-historic select { border-color: rgba(31,39,56,0.099); background: #ffffff; color: #1f2738; }
+.tema-erp #panell-historic .filtres-historic input:focus,
+.tema-erp #panell-historic .filtres-historic select:focus { border-color: rgba(31,39,56,0.405); box-shadow: 0 0 0 3px rgba(31,39,56,0.045); }
+.tema-erp #panell-historic .kpi { border-color: rgba(31,39,56,0.081); background: #ffffff; }
+.tema-erp #panell-historic .kpi .valor { color: #1f2738; }
+.tema-erp #panell-historic .taula-scroll { border: 1px solid rgba(31,39,56,0.108); background: #ffffff; }
+.tema-erp #panell-historic #historic-taula th { background: #ffffff; color: #46536b; }
+.tema-erp #panell-historic #historic-taula td { background: #ffffff; border-color: rgba(31,39,56,0.0585); color: #1f2738; }
+.tema-erp #panell-historic #historic-taula tr:hover td { background: #ffffff; }
+.tema-erp #panell-historic > .secondary-btn { border: 1px solid rgba(31,39,56,0.144); color: #1f2738; }
+.tema-erp #panell-historic > .secondary-btn:hover { border-color: rgba(31,39,56,0.45); background: rgba(31,39,56,0.045); color: #1f2738; }
+.tema-erp #fitxa-view #panell-produccio { border: 1px solid rgba(31,39,56,0.099); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #fitxa-view #panell-cronologia { border: 1px solid rgba(31,39,56,0.099); border-top-color: rgba(31,39,56,0.0495); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #panell-produccio > h3,
+.tema-erp #panell-cronologia > h3 { color: #46536b; }
+.tema-erp #panell-produccio .subtabs { border: 1px solid rgba(31,39,56,0.081); background: #ffffff; }
+.tema-erp #panell-produccio .subtabs .nav-tab { color: #6b7686; }
+.tema-erp #panell-produccio .subtabs .nav-tab:hover { background: rgba(31,39,56,0.0405); color: #1f2738; }
+.tema-erp #panell-produccio .filtres-produccio-compactes label { color: #46536b; }
+.tema-erp #panell-produccio .filtres-produccio-compactes select { border: 1px solid rgba(31,39,56,0.099); background: #ffffff; color: #1f2738; }
+.tema-erp #panell-produccio .filtres-produccio-compactes select:focus { border-color: rgba(31,39,56,0.405); box-shadow: 0 0 0 3px rgba(31,39,56,0.045); }
+.tema-erp #panell-produccio .filtres-produccio-compactes .app-select-trigger,
+.tema-erp #panell-produccio .filtres-produccio-compactes .filtre-torn-btn,
+.tema-erp #panell-produccio .filtres-produccio-compactes .torn-chip-unic,
+.tema-erp #panell-produccio .filtres-periode-produccio .app-select-trigger,
+.tema-erp #panell-produccio .filtres-periode-produccio .date-input { border: 1px solid rgba(31,39,56,0.099); background: #ffffff; color: #1f2738; }
+.tema-erp #panell-produccio .filtres-produccio-compactes .filtre-torn-btn.actiu,
+.tema-erp #panell-produccio .filtres-produccio-compactes .filtre-torn-btn.actiu[data-torn] { border-color: rgba(31,39,56,0.306); background: #ffffff; color: #1f2738; }
+.tema-erp #panell-cronologia .cronologia-chip { color: #46536b; }
+.tema-erp #panell-produccio .kpi { background: #ffffff; border-color: rgba(31,39,56,0.09); }
+.tema-erp #fitxa-view #panell-consums { border: 1px solid rgba(31,39,56,0.099); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #panell-consums > h3 { color: #46536b; }
+.tema-erp #panell-consums .consum-type-pill { border-color: rgba(31,39,56,0.099); background: #ffffff; color: #46536b; }
+.tema-erp #panell-consums .consum-type-pill:hover { border-color: rgba(31,39,56,0.378); color: #1f2738; }
+.tema-erp #panell-consums .consum-type-aire.actiu { border-color: rgba(47,59,82,0.55); background: rgba(47,59,82,0.11); }
+.tema-erp #panell-consums .filtres-historic label { color: #46536b; }
+.tema-erp #panell-consums .filtres-historic input { border-color: rgba(31,39,56,0.099); background: #ffffff; color: #1f2738; }
+.tema-erp #panell-consums .filtres-historic input:focus { border-color: rgba(31,39,56,0.405); box-shadow: 0 0 0 3px rgba(31,39,56,0.045); }
+.tema-erp #panell-consums .consum-kpi { border-color: rgba(31,39,56,0.09); background: #ffffff; }
+.tema-erp #panell-consums .consum-kpi .valor { color: #1f2738; }
+.tema-erp #panell-consums .consum-kpi .etiqueta { color: #6b7686; }
+.tema-erp #fitxa-view #panell-manteniment { border: 1px solid rgba(31,39,56,0.099); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #panell-manteniment > h3 { color: #46536b; }
+.tema-erp #panell-manteniment .kpi { border-color: rgba(31,39,56,0.09); background: #ffffff; }
+.tema-erp #panell-manteniment .kpi .valor { color: #1f2738; }
+.tema-erp #panell-manteniment .kpi .etiqueta { color: #6b7686; }
+.tema-erp #panell-manteniment .btn-secondary { border-color: rgba(31,39,56,0.144); color: #1f2738; }
+.tema-erp #panell-manteniment .btn-secondary:hover { border-color: rgba(31,39,56,0.45); color: #1f2738; }
+.tema-erp #panell-manteniment .manteniment-form-card { border: 1px solid rgba(31,39,56,0.099); background: #ffffff; }
+.tema-erp #panell-manteniment .manteniment-form-titol { color: #1f2738; }
+.tema-erp #panell-manteniment .manteniment-camp label { color: #46536b; }
+.tema-erp #panell-manteniment .manteniment-camp input { border-color: rgba(31,39,56,0.099); background: #ffffff; color: #1f2738; }
+.tema-erp #panell-manteniment .manteniment-camp input:focus { border-color: rgba(31,39,56,0.405); box-shadow: 0 0 0 3px rgba(31,39,56,0.045); }
+.tema-erp #panell-manteniment .manteniment-card { border-top-color: rgba(31,39,56,0.09); border-right-color: rgba(31,39,56,0.09); border-bottom-color: rgba(31,39,56,0.09); background: #ffffff; }
+.tema-erp #panell-manteniment .manteniment-card-nom { color: #1f2738; }
+.tema-erp #panell-manteniment .manteniment-card-material,
+.tema-erp #panell-manteniment .manteniment-notes { color: #46536b; }
+.tema-erp #panell-manteniment .manteniment-progres-track { background: #ffffff; }
+.tema-erp #panell-manteniment .manteniment-info-label { color: #6b7686; }
+.tema-erp #panell-manteniment .manteniment-info-valor { color: #1f2738; }
+.tema-erp #panell-manteniment .manteniment-card-botons { border-top: 1px solid rgba(31,39,56,0.063); }
+.tema-erp #panell-resum .resum-capcalera { border-color: rgba(31,39,56,0.099); background: linear-gradient(180deg,rgba(255,255,255,0.98),rgba(255,255,255,0.98)); }
+.tema-erp #panell-resum .resum-kpi,
+.tema-erp #panell-resum .resum-bloc { border-color: rgba(31,39,56,0.09); background: #ffffff; }
+.tema-erp #panell-resum .resum-indicadors-extra { border-color: rgba(31,39,56,0.09); background: #ffffff; }
+.tema-erp #clients-view .clients-search { border: 1px solid #c9d0da; background: #ffffff; }
+.tema-erp #clients-view .clients-search:focus-within { background: #ffffff; }
+.tema-erp #clients-view .clients-search svg { stroke: #6b7686; }
+.tema-erp #clients-view .clients-search input { color: #1f2738; }
+.tema-erp #clients-view .clients-search input::placeholder { color: #6b7686; }
+.tema-erp #clients-view .clients-overview { border-bottom: 1px solid rgba(31,39,56,0.081); }
+.tema-erp #clients-view .clients-overview > div { border-right: 1px solid rgba(31,39,56,0.072); }
+.tema-erp #clients-view .clients-overview span { color: #6b7686; }
+.tema-erp #clients-view .clients-overview strong { color: #1f2738; }
+.tema-erp #clients-view .clients-list-heading h3 { color: #1f2738; }
+.tema-erp #clients-view .clients-list-heading > span { color: #6b7686; }
+.tema-erp #clients-view .clients-section-label { color: #6b7686; }
+.tema-erp #clients-view .client-card { border-color: #e4e8ee; background: linear-gradient(180deg,#ffffff,#ffffff); }
+.tema-erp #clients-view .client-card::after { border: 1px solid rgba(31,39,56,0.0405); background: rgba(31,39,56,0.0225); }
+.tema-erp #clients-view .client-card:hover { border-color: rgba(31,39,56,0.54); background: #ffffff; }
+.tema-erp #clients-view .client-card-configurable:focus-visible { box-shadow: 0 0 0 2px rgba(31,39,56,0.108); }
+.tema-erp #clients-view .client-plan-icon { color: #46536b; background: #ffffff; }
+.tema-erp #clients-view .client-avatar > span { color: #1f2738; }
+.tema-erp #clients-view .client-card-projectes { color: #6b7686; }
+.tema-erp #clients-view .flag-btn { border-color: #c9d0da; background: #ffffff; }
+.tema-erp #clients-view .client-card-meta > span:not(.pla-badge) { border: 1px solid #c9d0da; background: #ffffff; color: #46536b; }
+.tema-erp #clients-view .client-card-facturacio { border-top: 1px solid rgba(31,39,56,0.09); }
+.tema-erp #clients-view .client-card .projecte-data label { color: #6b7686; }
+.tema-erp #clients-view .client-price-input { border: 1px solid #c9d0da; background: #ffffff; }
+.tema-erp #clients-view .client-price-input:focus-within { background: #ffffff; }
+.tema-erp #clients-view .client-price-input > span { color: #46536b; }
+.tema-erp #clients-view .input-preu-base { color: #1f2738; }
+.tema-erp #clients-view .client-card-linia,
+.tema-erp #clients-view .client-card-total { color: #1f2738; }
+.tema-erp #clients-view .client-card-linia { border-top: 1px solid rgba(31,39,56,0.0495); }
+.tema-erp #clients-view .client-card-total { border-top: 1px solid rgba(31,39,56,0.09); }
+.tema-erp #clients-view .client-card-total span:first-child { color: #1f2738; }
+.tema-erp #clients-view .client-card-total span:last-child { color: #1f2738; }
+.tema-erp #clients-view .client-card-action { border-top: 1px solid rgba(31,39,56,0.072); color: #46536b; }
+.tema-erp #clients-view .client-card:hover .client-card-action { color: #1f2738; }
+.tema-erp #clients-view .idioma-popup { border-color: #c9d0da; background: #ffffff; }
+.tema-erp #clients-view .empty-state { border: 1px solid #e4e8ee; background: #ffffff; }
+@media (max-width:720px) {
+  .tema-erp #clients-view .clients-overview > div,
+  .tema-erp #clients-view .clients-overview > div:first-child { border-bottom: 1px solid rgba(31,39,56,0.063); }
+}
+@media (max-width:560px) {
+  .tema-erp #panell-parades .parada-mobile-card { border: 1px solid rgba(31,39,56,0.09); background: #ffffff; }
+  .tema-erp #panell-parades .parada-mobile-cap { border-bottom: 1px solid rgba(31,39,56,0.063); }
+  .tema-erp #panell-parades .parada-mobile-cap strong { color: #1f2738; }
+  .tema-erp #panell-parades .parada-mobile-card dl > div { border-bottom: 1px solid rgba(31,39,56,0.0495); }
+  .tema-erp #panell-parades .parada-mobile-card dl > div:nth-child(odd) { border-right: 1px solid rgba(31,39,56,0.0495); }
+  .tema-erp #panell-parades .parada-mobile-card dt { color: #6b7686; }
+  .tema-erp #panell-parades .parada-mobile-card dd { color: #1f2738; }
+  .tema-erp #fitxa-view .dada-mobile-card { border: 1px solid rgba(31,39,56,0.09); background: #ffffff; }
+  .tema-erp #fitxa-view .dada-mobile-cap { border-bottom: 1px solid rgba(31,39,56,0.063); }
+  .tema-erp #fitxa-view .dada-mobile-cap strong { color: #1f2738; }
+  .tema-erp #fitxa-view .dada-mobile-cap > span:not(.historic-code-chip) { color: #6b7686; }
+  .tema-erp #fitxa-view .dada-mobile-card dl > div { border-bottom: 1px solid rgba(31,39,56,0.0495); }
+  .tema-erp #fitxa-view .dada-mobile-card dl > div:nth-child(odd) { border-right: 1px solid rgba(31,39,56,0.0495); }
+  .tema-erp #fitxa-view .dada-mobile-card dt { color: #6b7686; }
+  .tema-erp #fitxa-view .dada-mobile-card dd { color: #1f2738; }
+}

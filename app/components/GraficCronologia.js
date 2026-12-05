@@ -349,7 +349,7 @@ const GraficCronologia = forwardRef(function GraficCronologia(
           },
         },
         scales: {
-          x: { min: 0, max: 1440, ticks: { color: '#8a95a5', stepSize: 120, callback: formatMinutsHora }, grid: { color: '#2c343f' } },
+          x: { min: 0, max: 1440, ticks: { color: '#8a95a5', stepSize: 120, callback: formatMinutsHora }, grid: { color: '#e9edf2' } },
           y: { ticks: { color: '#8a95a5' }, grid: { display: false } },
         },
       },

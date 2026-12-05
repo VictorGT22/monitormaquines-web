@@ -58,43 +58,68 @@ export default function MaquinaCard({ maquina: m }) {
     if (clicable) router.push('/maquines?id=' + m.machineId);
   }
 
+  // Estructura calcada de la targeta de projecte de l'ERP (ProjectesTargeta):
+  // capçalera (insígnia amb el codi + nom + etiquetes + imatge a la dreta),
+  // fila de camps amb etiqueta petita en majúscules i peu amb les barres.
   return (
     <div
-      className={'maquina-card' + (incomunicada ? ' incomunicada' : '') + (desactivada ? ' desactivada' : '')}
+      className={'maquina-card mc-erp vora-' + m.estatActual + (incomunicada ? ' incomunicada' : '') + (desactivada ? ' desactivada' : '')}
       onClick={clicable ? activar : undefined}
       tabIndex={clicable ? 0 : undefined}
       role={clicable ? 'button' : undefined}
       aria-label={clicable ? m.nom : undefined}
       onKeyDown={clicable ? (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); activar(); } } : undefined}
     >
-      <div className="img-placeholder">
-        {m.imatgeUrl ? <img src={m.imatgeUrl} alt={m.nom} /> : t(idioma, 'senseImatge')}
-        <div className="img-badge">
+      <div className="mc-cap">
+        <div className="mc-id">
+          <span className="mc-badge">{m.machineId}</span>
+          <span className="mc-tipus">{t(idioma, 'targeta_maquina')}</span>
+        </div>
+        <div className="mc-titol">
+          <div className="mc-nom">{m.nom}</div>
+          <div className="mc-etiquetes">
+            {m.clientNom ? <span className="mc-tag">{m.clientNom}</span> : null}
+            {m.visiblePelClient === false ? <span className="mc-tag mc-tag-avis">{t(idioma, 'chip_postamarxa')}</span> : null}
+          </div>
+        </div>
+        <div className="mc-img">
+          {m.imatgeUrl ? <img src={m.imatgeUrl} alt={m.nom} /> : <span className="mc-img-buida">{t(idioma, 'senseImatge')}</span>}
+        </div>
+      </div>
+
+      <div className="mc-meta">
+        <div className="mc-camp">
+          <span className="mc-lbl">{t(idioma, 'targeta_estat')}</span>
           <span className={'estat-badge estat-' + m.estatActual}>
             {incomunicada && <IconaWifiOff />}
             {t(idioma, 'estat_' + m.estatActual)}
           </span>
         </div>
-      </div>
-      <div className="maquina-info">
-        <div className="maquina-top">
-          {m.clientNom ? <div className="client-tag">{m.clientNom}</div> : null}
-          <span className="nom">{m.nom}</span>
-          <span className="maquina-num">{m.machineId}</span>
-          {m.visiblePelClient === false ? <span className="chip-postamarxa">{t(idioma, 'chip_postamarxa')}</span> : null}
-        </div>
-        <div className="barres-dades">
-          <BarraDades etiqueta={t(idioma, 'barra_produccio')} classeOmpliment="fill-produccio" hores={m.horesProduccio} />
-          <BarraDades etiqueta={t(idioma, 'barra_alarma')} classeOmpliment="fill-alarma" hores={m.horesAlarma} />
-          <BarraDades etiqueta={t(idioma, 'barra_parada')} classeOmpliment="fill-parada" hores={m.horesParada} />
-        </div>
         {clicable && (
-          <div className="peces-avui-row">
-            <span className="torn-punt" style={{ background: COLORS_TORN[m.tornActual] || 'var(--text-muted)' }} />
-            <IconaPeces />
-            <number-flow ref={numFlowRef} class="peces-avui-valor"></number-flow>
+          <div className="mc-camp">
+            <span className="mc-lbl">{t(idioma, 'targeta_peces_avui')}</span>
+            <span className="mc-valor">
+              <IconaPeces />
+              <number-flow ref={numFlowRef} class="peces-avui-valor"></number-flow>
+            </span>
           </div>
         )}
+        {clicable && m.tornActual ? (
+          <div className="mc-camp">
+            <span className="mc-lbl">{t(idioma, 'targeta_torn')}</span>
+            <span className="mc-valor">
+              <span className="torn-punt" style={{ background: COLORS_TORN[m.tornActual] || '#9aa4b2' }} />
+              {t(idioma, 'torns')?.[m.tornActual] || m.tornActual}
+            </span>
+          </div>
+        ) : null}
+      </div>
+
+
+      <div className="mc-peu barres-dades">
+        <BarraDades etiqueta={t(idioma, 'barra_produccio')} classeOmpliment="fill-produccio" hores={m.horesProduccio} />
+        <BarraDades etiqueta={t(idioma, 'barra_alarma')} classeOmpliment="fill-alarma" hores={m.horesAlarma} />
+        <BarraDades etiqueta={t(idioma, 'barra_parada')} classeOmpliment="fill-parada" hores={m.horesParada} />
       </div>
     </div>
   );

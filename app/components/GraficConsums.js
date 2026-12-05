@@ -56,8 +56,8 @@ const GraficConsums = forwardRef(function GraficConsums({ consums, idioma }, ref
           legend: { display: true, labels: { color: '#8a95a5', usePointStyle: true, boxWidth: 8, boxHeight: 8 } },
         },
         scales: {
-          x: { ticks: { color: '#8a95a5' }, grid: { color: '#2c343f' } },
-          yConsum: { position: 'left', ticks: { color: '#8a95a5' }, grid: { color: '#2c343f' }, beginAtZero: true },
+          x: { ticks: { color: '#8a95a5' }, grid: { color: '#e9edf2' } },
+          yConsum: { position: 'left', ticks: { color: '#8a95a5' }, grid: { color: '#e9edf2' }, beginAtZero: true },
           yProduccio: { position: 'right', ticks: { color: '#8a95a5' }, grid: { display: false }, beginAtZero: true },
         },
       },

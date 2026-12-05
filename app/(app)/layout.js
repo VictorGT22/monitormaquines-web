@@ -42,7 +42,7 @@ export default function AppLayout({ children }) {
     <MaquinesProvider>
     <ProjectesErpProvider>
     <ClientsFacturacioProvider>
-    <div id="app-view">
+    <div id="app-view" className="tema-erp">
       <div id="app-header">
         <div className="header-left">
           <span className="header-logo"><img src="https://i.imgur.com/9mcC7UG.png" alt="NEXA" /></span>

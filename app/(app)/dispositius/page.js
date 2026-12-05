@@ -69,8 +69,8 @@ function GraficConnectivitat({ serie }) {
           legend: { display: false },
         },
         scales: {
-          x: { ticks: { color: '#8a95a5', maxTicksLimit: 8 }, grid: { color: '#2c343f' } },
-          y: { ticks: { color: '#8a95a5', precision: 0 }, grid: { color: '#2c343f' }, beginAtZero: true },
+          x: { ticks: { color: '#8a95a5', maxTicksLimit: 8 }, grid: { color: '#e9edf2' } },
+          y: { ticks: { color: '#8a95a5', precision: 0 }, grid: { color: '#e9edf2' }, beginAtZero: true },
         },
       },
     });

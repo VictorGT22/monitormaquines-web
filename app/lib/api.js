@@ -82,6 +82,10 @@ export async function getMaquinesProduccioAvui(token, filtres) {
   return apiFetch_('/maquines-produccio-avui' + qs_(filtres), { token });
 }
 
+export async function getLogosClients(token) {
+  return apiFetch_('/logos-clients', { token });
+}
+
 export async function getFiltresAdmin(token) {
   return apiFetch_('/filtres-admin', { token });
 }

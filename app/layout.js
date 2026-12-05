@@ -1,5 +1,7 @@
 import Script from "next/script";
 import "./original.css";
+import "./tema-erp-auto.css";
+import "./tema-erp.css";
 import { AuthProvider } from "./lib/auth-context";
 
 export const metadata = {

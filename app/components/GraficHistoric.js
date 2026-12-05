@@ -107,8 +107,8 @@ const GraficHistoric = forwardRef(function GraficHistoric({ historic, idioma, on
           tooltip: { mode: 'index', intersect: false },
         },
         scales: {
-          x: { stacked: true, ticks: { color: '#8a95a5' }, grid: { color: '#2c343f' } },
-          y: { stacked: true, ticks: { color: '#8a95a5', precision: 0 }, grid: { color: '#2c343f' }, beginAtZero: true },
+          x: { stacked: true, ticks: { color: '#8a95a5' }, grid: { color: '#e9edf2' } },
+          y: { stacked: true, ticks: { color: '#8a95a5', precision: 0 }, grid: { color: '#e9edf2' }, beginAtZero: true },
         },
       },
     });
